@@ -1,0 +1,117 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "noah-kv-dev.zoomx",
+	"name": "ZoomX",
+	"version": "v1.0.0",
+	"developer": "Noah",
+	"description": "Pro-grade pause camera zoom & inspection HUD for Geometry Dash.",
+	"links": {
+		"source": "https://github.com"
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.1"
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable ZoomX",
+			"default": true
+		},
+		"show-main-menu-btn": {
+			"type": "bool",
+			"name": "Show Main Menu Button",
+			"default": true
+		},
+		"show-pause-menu-btn": {
+			"type": "bool",
+			"name": "Show Pause Menu Toggle Button",
+			"default": true
+		},
+		"show-hud": {
+			"type": "bool",
+			"name": "Show Pro Zoom HUD",
+			"default": true
+		},
+		"hud-presets": {
+			"type": "bool",
+			"name": "Show Quick Preset Buttons (1x/2x/4x/8x)",
+			"default": true
+		},
+		"smooth-zoom": {
+			"type": "bool",
+			"name": "Smooth Camera Interpolation",
+			"default": true
+		},
+		"hud-opacity": {
+			"type": "float",
+			"name": "HUD Opacity",
+			"default": 0.85,
+			"min": 0.2,
+			"max": 1.0
+		},
+		"hud-scale": {
+			"type": "float",
+			"name": "HUD Scale",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 1.8
+		},
+		"zoom-with-scroll": {
+			"type": "bool",
+			"name": "Scroll Wheel Zoom",
+			"default": true
+		},
+		"scroll-sensitivity": {
+			"type": "float",
+			"name": "Scroll Sensitivity",
+			"default": 0.12,
+			"min": 0.02,
+			"max": 0.40
+		},
+		"button-zoom-step": {
+			"type": "float",
+			"name": "Button Zoom Step",
+			"default": 0.5,
+			"min": 0.1,
+			"max": 2.0
+		},
+		"zoom-with-touch": {
+			"type": "bool",
+			"name": "Pinch To Zoom",
+			"default": true
+		},
+		"allow-panning": {
+			"type": "bool",
+			"name": "Drag & Keyboard Panning",
+			"default": true
+		},
+		"max-zoom": {
+			"type": "float",
+			"name": "Max Zoom Multiplier",
+			"default": 12.0,
+			"min": 2.0,
+			"max": 30.0
+		},
+		"no-zoom-limit": {
+			"type": "bool",
+			"name": "No Zoom Limit",
+			"default": false
+		},
+		"auto-hide-pause": {
+			"type": "bool",
+			"name": "Auto-Hide Pause UI When Zoomed",
+			"default": true
+		},
+		"always-hide-pause": {
+			"type": "bool",
+			"name": "Always Hide Pause UI",
+			"default": false
+		}
+	}
+}
