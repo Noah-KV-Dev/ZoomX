@@ -12,7 +12,7 @@
 	"developer": "Noah",
 	"description": "Pro-grade pause camera zoom & inspection HUD for Geometry Dash.",
 	"links": {
-		"source": "https://github.com"
+		"source": "https://github.com/Noah-KV-Dev/ZoomX"
 	},
 	"dependencies": {
 		"geode.node-ids": ">=v1.24.1"
